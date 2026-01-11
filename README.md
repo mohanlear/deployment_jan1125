@@ -24,4 +24,24 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
+Step 5: test the changes in the local. push the changes to the repository
+```bash
+git add .
+git commit -m "added app.py and requirements.txt and checked the changes in local"
+git push -u origin main
+```
 
+Step 6: Sign in to AWS account - sign in to console - click on ec2 server in the left top menu - click on launch instance
+Step 7: Follow the steps as pe the creation of server. check the os and memory and add a security rule to allow the port 8501
+```bash
+git clone <<repo_name>>
+sudo apt update
+
+sudo apt install -y python3-full python3-venv
+python3 -m venv venv
+source venv/bin/activate
+pip install --upgrade pip
+pip install -r requirements.txt
+export OPENAI_API_KEY="openai key"
+streamlit run app.py
+```
